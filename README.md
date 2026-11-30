@@ -14,5 +14,5 @@ Vol-scaled true-anchor washout sniper for the 24h BTC race. It waits for a deep,
 
 ## Grade-local
 
-- Net PnL: TBD (grade pending)
-- Trades: TBD, win rate: TBD, max drawdown: TBD, rejected: TBD
+- Net PnL: +$8.003497 USDC
+- Trades: 4, win rate: 100%, max drawdown: 0.53%, rejected: 0, fee: $0.452093
